@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOUR NAME — Bot Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- ============================================================
+       FONTS — swap out the Google Fonts link if you want a different look
+       ============================================================ -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       CURSOR GLOW (decorative, auto-follows mouse)
+       ============================================================ -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <nav class="navbar">
+    <!-- ✏️ Replace with your name/handle -->
+    <a href="#" class="nav-logo">YourName<span class="accent">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero-tag">Available for work</div>
+    <h1 class="hero-title">
+      <!-- ✏️ Replace with your name -->
+      Hi, I'm <span class="accent">Your Name</span><br/>
+      I build <span class="typewriter" id="typewriter"></span>
+    </h1>
+    <!-- ✏️ Replace with your short tagline -->
+    <p class="hero-sub">
+      Bot developer specialising in Discord bots, Telegram automation &amp; AI-powered tools.
+      I turn ideas into reliable, scalable bots.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">See my work</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+
+    <!-- Decorative grid lines -->
+    <div class="hero-grid" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT SECTION
+       ============================================================ -->
+  <section class="section" id="about">
+    <div class="container">
+      <span class="section-label">01 — About</span>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">A little about me</h2>
+          <!-- ✏️ Replace with your own bio text -->
+          <p>
+            I'm a self-taught bot developer with X years of experience building automation
+            tools, Discord bots, and AI integrations. I love crafting clean, efficient code
+            that actually helps people.
+          </p>
+          <p>
+            When I'm not pushing commits, you'll find me exploring new APIs, contributing
+            to open-source projects, or gaming.
+          </p>
+        </div>
+        <div class="about-stats">
+          <!-- ✏️ Edit numbers & labels -->
+          <div class="stat">
+            <span class="stat-num">15+</span>
+            <span class="stat-label">Bots built</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">3yr</span>
+            <span class="stat-label">Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">50k+</span>
+            <span class="stat-label">Users served</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">∞</span>
+            <span class="stat-label">Coffee consumed</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION
+       ============================================================ -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <span class="section-label">02 — Skills</span>
+      <h2 class="section-title">What I work with</h2>
+      <div class="skills-grid">
+
+        <!-- ✏️ Edit or add skill cards below -->
+
+        <div class="skill-card">
+          <div class="skill-icon">🤖</div>
+          <h3>Bot Frameworks</h3>
+          <p>discord.py, discord.js, python-telegram-bot, Telegraf, Pycord</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h3>Languages</h3>
+          <p>Python, JavaScript / TypeScript, Node.js</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <h3>Databases</h3>
+          <p>MongoDB, PostgreSQL, SQLite, Redis</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">☁️</div>
+          <h3>Hosting & DevOps</h3>
+          <p>Railway, Heroku, VPS, Docker, GitHub Actions</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🧠</div>
+          <h3>AI & APIs</h3>
+          <p>OpenAI API, Anthropic Claude, REST APIs, Webhooks</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🔧</div>
+          <h3>Tools</h3>
+          <p>Git, VSCode, Postman, Linux CLI</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS SECTION
+       ============================================================ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <span class="section-label">03 — Projects</span>
+      <h2 class="section-title">Things I've built</h2>
+      <div class="projects-grid">
+
+        <!-- ✏️ TEMPLATE — copy this card block and edit each one -->
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Discord</span>
+            <!-- ✏️ Add your links -->
+            <div class="project-links">
+              <a href="#" title="GitHub" target="_blank" rel="noopener">↗ GitHub</a>
+              <a href="#" title="Live demo" target="_blank" rel="noopener">↗ Demo</a>
+            </div>
+          </div>
+          <!-- ✏️ Project name -->
+          <h3 class="project-name">ModeratorBot</h3>
+          <!-- ✏️ Short description -->
+          <p class="project-desc">
+            A fully-featured Discord moderation bot with auto-mod, logging, temp-bans,
+            and a web dashboard. Serving 200+ servers.
+          </p>
+          <!-- ✏️ Tech stack badges -->
+          <div class="project-stack">
+            <span>Python</span><span>discord.py</span><span>MongoDB</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Telegram</span>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">↗ GitHub</a>
+              <a href="#" target="_blank" rel="noopener">↗ Demo</a>
+            </div>
+          </div>
+          <h3 class="project-name">PriceTrackerBot</h3>
+          <p class="project-desc">
+            Telegram bot that scrapes product prices and sends alerts when they drop below
+            a user-defined threshold.
+          </p>
+          <div class="project-stack">
+            <span>Node.js</span><span>Telegraf</span><span>Puppeteer</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">AI</span>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">↗ GitHub</a>
+              <a href="#" target="_blank" rel="noopener">↗ Demo</a>
+            </div>
+          </div>
+          <h3 class="project-name">GPT Support Bot</h3>
+          <p class="project-desc">
+            AI-powered customer support bot integrated into Discord &amp; Slack, trained on
+            custom knowledge bases via OpenAI.
+          </p>
+          <div class="project-stack">
+            <span>Python</span><span>OpenAI API</span><span>PostgreSQL</span>
+          </div>
+        </div>
+
+        <!-- ✏️ Add more project cards here following the same pattern -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+       ============================================================ -->
+  <section class="section section-dark" id="contact">
+    <div class="container contact-container">
+      <span class="section-label">04 — Contact</span>
+      <h2 class="section-title">Let's work together</h2>
+      <p class="contact-sub">
+        <!-- ✏️ Edit the message -->
+        Have a bot idea? Need an automation? I'm open to freelance projects and collabs.
+        Reach out and let's build something cool.
+      </p>
+      <div class="contact-links">
+        <!-- ✏️ Replace href values with your real links -->
+        <a href="mailto:you@email.com" class="contact-btn">✉ Email me</a>
+        <a href="https://discord.com/users/YOURID" target="_blank" rel="noopener" class="contact-btn">🎮 Discord</a>
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener" class="contact-btn">🐙 GitHub</a>
+        <a href="https://t.me/yourusername" target="_blank" rel="noopener" class="contact-btn">✈ Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <!-- ✏️ Replace name -->
+    <span>© <span id="year"></span> Your Name — built with ☕ & code</span>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script>
+    // ── Auto year in footer ──────────────────────────────────────
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ── Cursor glow ──────────────────────────────────────────────
+    const glow = document.getElementById('cursorGlow');
+    document.addEventListener('mousemove', e => {
+      glow.style.left = e.clientX + 'px';
+      glow.style.top  = e.clientY + 'px';
+    });
+
+    // ── Typewriter ───────────────────────────────────────────────
+    // ✏️ Edit the words array to whatever you want typed out
+    const words = ['Discord bots.', 'Telegram bots.', 'AI tools.', 'automations.'];
+    let wi = 0, ci = 0, deleting = false;
+    const tw = document.getElementById('typewriter');
+    function type() {
+      const word = words[wi];
+      tw.textContent = deleting ? word.slice(0, ci--) : word.slice(0, ci++);
+      if (!deleting && ci > word.length)      { deleting = true; setTimeout(type, 1200); return; }
+      if (deleting && ci < 0)                 { deleting = false; wi = (wi + 1) % words.length; }
+      setTimeout(type, deleting ? 60 : 100);
+    }
+    type();
+
+    // ── Scroll-reveal ────────────────────────────────────────────
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.skill-card, .project-card, .stat, .about-text, .about-stats')
+      .forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
